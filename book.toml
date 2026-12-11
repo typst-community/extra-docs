@@ -35,5 +35,5 @@ command = "cargo run --release --manifest-path ./typst-extra-docs/Cargo.toml"
 # `%ad` can also be obtained from GitHub API: `gh api /repos/typst/REPO/commits/COMMIT --jq .commit.author.date`
 typst = "a51e02804 2026-08-07T15:01:39+02:00"
 codex = "930ec5c 2026-07-09T13:15:58Z"
-hayagriva = "2dbaa50 2026-10-23T17:02:20+02:00"
-packages = "76fcf18 2026-11-13T09:19:38Z"
+hayagriva = "1d95895 2026-12-09T19:38:29+01:00"
+packages = "357bed0 2026-12-11T14:56:40Z"

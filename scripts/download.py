@@ -129,6 +129,7 @@ def download_packages(repo, /) -> None:
         ("documentation.md", "The README file, and documentation in general"),
         ("licensing.md", "Licensing your package"),
         ("tips.md", "Further tips"),
+        ("files.md", "Files"),
         ("CATEGORIES.md", "List of categories"),
         ("DISCIPLINES.md", "List of disciplines"),
     ]:
